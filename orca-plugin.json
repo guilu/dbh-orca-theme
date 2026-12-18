@@ -1,0 +1,34 @@
+{
+  "manifestVersion": 2,
+  "id": "dbh-theme",
+  "publisher": "local",
+  "name": "DBH",
+  "version": "1.0.2",
+  "execution": "data",
+  "description": "A dark, blue-slate application theme based on Darcula, with muted surfaces and warm cream accents, plus Darcula syntax colors and a matching Gruvbox Material terminal palette with custom background color. Made by @diegobarrioh.",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.245"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "darcula",
+        "title": "DBH",
+        "path": "themes/darcula.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "dbh",
+        "title": "DBH",
+        "path": "terminal/dbh.json"
+      }
+    ]
+  },
+  "capabilities": [],
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "DBH theme in Orca with bots and projects in the left sidebar, an agent session in the center, and a file tree on the right"
+  }
+}
